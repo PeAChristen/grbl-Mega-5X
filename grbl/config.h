@@ -52,8 +52,8 @@
 // unpredictable behavior!
 //----------------------------------------------------------------------
 
-#define N_AXIS 5        // Number of axes (3 to 6)
-#define N_AXIS_LINEAR 3 // Number of linears axis, must be <= N_AXIS
+#define N_AXIS 4        // Number of axes (3 to 6)
+#define N_AXIS_LINEAR 4 // Number of linears axis, must be <= N_AXIS
 
 // Axis indexing and names
 #define AXIS_1 0        // Axis indexing value. Must start with 0 and be continuous.
